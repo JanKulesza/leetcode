@@ -7,11 +7,9 @@ class Solution {
         while(reversed < x) {
             reversed *= 10;
             reversed += x % 10;
-            if(reversed == x)
-                return true;
             x /= 10;
         }
 
-        return x == reversed;
+        return x == reversed || x == reversed / 10;
     }
 }
