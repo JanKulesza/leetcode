@@ -3,9 +3,11 @@ class Solution {
         PriorityQueue<Integer> pq = new PriorityQueue<>(Collections.reverseOrder());
         for(int s : stones)
             pq.offer(s);
+        int x;
+        int y;
         while(pq.size() > 1) {
-            int x = pq.poll();
-            int y = pq.poll();
+            x = pq.poll();
+            y = pq.poll();
             if(x != y)
                 pq.offer(Math.abs(y - x));
         }
