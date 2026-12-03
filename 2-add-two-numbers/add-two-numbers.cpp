@@ -13,7 +13,7 @@ public:
     ListNode* addTwoNumbers(ListNode* l1, ListNode* l2) {
         ListNode dummy(0);
         ListNode* o = &dummy;
-        int carry = 0;
+        int8_t carry = 0;
         while (l1 || l2 || carry) {
             if (l1) {
                 carry += l1->val;
