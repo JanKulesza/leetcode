@@ -7,11 +7,8 @@ class Solution {
 
         for(int r = 0; r < n; r++) {
             char c = s.charAt(r);
-            if(map.containsKey(c)) {
-                if(map.get(c) >= l) {
-                    l = map.get(c) + 1;
-                }
-                map.remove(c);
+            if(map.containsKey(c) && map.get(c) >= l) {
+                l = map.get(c) + 1;
             }
             longest = Math.max(longest, r - l + 1);
             map.put(c, r);
